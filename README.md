@@ -20,7 +20,7 @@ I am currently working as a **Software Developer at WPP Production**, where I co
 
 * 🌍 I'm based in Buenos Aires, Argentina  
 * ✉️ You can contact me at [facundo.mingorance@hotmail.com](mailto:facundo.mingorance@hotmail.com)  
-* 🚀 Currently working at **WPP Production**  
+* 🚀 Currently working as **Software Developer** at **WPP Production**  
 * 🎓 Programming Technician Associate Degree — Universidad Tecnológica Nacional (UTN)
 * 🎓 Currently pursuing a Bachelor's Degree in Data Science — Universidad del Gran Rosario (UGR)
 ---
