@@ -33,7 +33,7 @@ I am currently working as a **Software Developer at WPP Production**, where I co
 
 ### 📊 GitHub Stats
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FacuM87&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20Languages)](https://github.com/FacuM87)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FacuM87&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20Languages&hide=jupyter%20notebook&size_weight=0.5&count_weight=0.5)](https://github.com/FacuM87)
 
 ---
 
